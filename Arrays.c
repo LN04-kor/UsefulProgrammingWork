@@ -2,6 +2,7 @@
 #include <stdlib.h>
 
 //---------------------------------------------------
+//this function need library stdlib.h(calloc)
 //make 2D square array of size_x * size_y
 //pls use free(arr) when you finish using the array
 //if you don't, it will cause memory leak
